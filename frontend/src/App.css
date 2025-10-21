@@ -1,0 +1,8 @@
+/* App-level layout scaffolding */
+.app-root {
+  position: relative;
+}
+
+.sticky-nav-spacer {
+  height: 72px; /* sticky navbar height */
+}
